@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		EC78E9E22EA7F4BB0034AB12 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EC78E9CC2EA7F4BA0034AB12 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EC78E9D32EA7F4BA0034AB12;
+			remoteInfo = OverthinkingTracker;
+		};
+		EC78E9EC2EA7F4BB0034AB12 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EC78E9CC2EA7F4BA0034AB12 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EC78E9D32EA7F4BA0034AB12;
+			remoteInfo = OverthinkingTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EC78E9D42EA7F4BA0034AB12 /* OverthinkingTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OverthinkingTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC78E9E12EA7F4BB0034AB12 /* OverthinkingTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OverthinkingTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC78E9EB2EA7F4BB0034AB12 /* OverthinkingTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OverthinkingTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EC78E9D62EA7F4BA0034AB12 /* OverthinkingTracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OverthinkingTracker;
+			sourceTree = "<group>";
+		};
+		EC78E9E42EA7F4BB0034AB12 /* OverthinkingTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OverthinkingTrackerTests;
+			sourceTree = "<group>";
+		};
+		EC78E9EE2EA7F4BB0034AB12 /* OverthinkingTrackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = OverthinkingTrackerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EC78E9D12EA7F4BA0034AB12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC78E9DE2EA7F4BB0034AB12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC78E9E82EA7F4BB0034AB12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EC78E9CB2EA7F4BA0034AB12 = {
+			isa = PBXGroup;
+			children = (
+				EC78E9D62EA7F4BA0034AB12 /* OverthinkingTracker */,
+				EC78E9E42EA7F4BB0034AB12 /* OverthinkingTrackerTests */,
+				EC78E9EE2EA7F4BB0034AB12 /* OverthinkingTrackerUITests */,
+				EC78E9D52EA7F4BA0034AB12 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EC78E9D52EA7F4BA0034AB12 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EC78E9D42EA7F4BA0034AB12 /* OverthinkingTracker.app */,
+				EC78E9E12EA7F4BB0034AB12 /* OverthinkingTrackerTests.xctest */,
+				EC78E9EB2EA7F4BB0034AB12 /* OverthinkingTrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EC78E9D32EA7F4BA0034AB12 /* OverthinkingTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC78E9F52EA7F4BB0034AB12 /* Build configuration list for PBXNativeTarget "OverthinkingTracker" */;
+			buildPhases = (
+				EC78E9D02EA7F4BA0034AB12 /* Sources */,
+				EC78E9D12EA7F4BA0034AB12 /* Frameworks */,
+				EC78E9D22EA7F4BA0034AB12 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EC78E9D62EA7F4BA0034AB12 /* OverthinkingTracker */,
+			);
+			name = OverthinkingTracker;
+			packageProductDependencies = (
+			);
+			productName = OverthinkingTracker;
+			productReference = EC78E9D42EA7F4BA0034AB12 /* OverthinkingTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EC78E9E02EA7F4BB0034AB12 /* OverthinkingTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC78E9F82EA7F4BB0034AB12 /* Build configuration list for PBXNativeTarget "OverthinkingTrackerTests" */;
+			buildPhases = (
+				EC78E9DD2EA7F4BB0034AB12 /* Sources */,
+				EC78E9DE2EA7F4BB0034AB12 /* Frameworks */,
+				EC78E9DF2EA7F4BB0034AB12 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EC78E9E32EA7F4BB0034AB12 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EC78E9E42EA7F4BB0034AB12 /* OverthinkingTrackerTests */,
+			);
+			name = OverthinkingTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = OverthinkingTrackerTests;
+			productReference = EC78E9E12EA7F4BB0034AB12 /* OverthinkingTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EC78E9EA2EA7F4BB0034AB12 /* OverthinkingTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EC78E9FB2EA7F4BB0034AB12 /* Build configuration list for PBXNativeTarget "OverthinkingTrackerUITests" */;
+			buildPhases = (
+				EC78E9E72EA7F4BB0034AB12 /* Sources */,
+				EC78E9E82EA7F4BB0034AB12 /* Frameworks */,
+				EC78E9E92EA7F4BB0034AB12 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EC78E9ED2EA7F4BB0034AB12 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EC78E9EE2EA7F4BB0034AB12 /* OverthinkingTrackerUITests */,
+			);
+			name = OverthinkingTrackerUITests;
+			packageProductDependencies = (
+			);
+			productName = OverthinkingTrackerUITests;
+			productReference = EC78E9EB2EA7F4BB0034AB12 /* OverthinkingTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EC78E9CC2EA7F4BA0034AB12 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					EC78E9D32EA7F4BA0034AB12 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					EC78E9E02EA7F4BB0034AB12 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EC78E9D32EA7F4BA0034AB12;
+					};
+					EC78E9EA2EA7F4BB0034AB12 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EC78E9D32EA7F4BA0034AB12;
+					};
+				};
+			};
+			buildConfigurationList = EC78E9CF2EA7F4BA0034AB12 /* Build configuration list for PBXProject "OverthinkingTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EC78E9CB2EA7F4BA0034AB12;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EC78E9D52EA7F4BA0034AB12 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EC78E9D32EA7F4BA0034AB12 /* OverthinkingTracker */,
+				EC78E9E02EA7F4BB0034AB12 /* OverthinkingTrackerTests */,
+				EC78E9EA2EA7F4BB0034AB12 /* OverthinkingTrackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EC78E9D22EA7F4BA0034AB12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC78E9DF2EA7F4BB0034AB12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC78E9E92EA7F4BB0034AB12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EC78E9D02EA7F4BA0034AB12 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC78E9DD2EA7F4BB0034AB12 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC78E9E72EA7F4BB0034AB12 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EC78E9E32EA7F4BB0034AB12 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EC78E9D32EA7F4BA0034AB12 /* OverthinkingTracker */;
+			targetProxy = EC78E9E22EA7F4BB0034AB12 /* PBXContainerItemProxy */;
+		};
+		EC78E9ED2EA7F4BB0034AB12 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EC78E9D32EA7F4BA0034AB12 /* OverthinkingTracker */;
+			targetProxy = EC78E9EC2EA7F4BB0034AB12 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EC78E9F32EA7F4BB0034AB12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EC78E9F42EA7F4BB0034AB12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EC78E9F62EA7F4BB0034AB12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BlacksmithCodeworks.OverthinkingTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EC78E9F72EA7F4BB0034AB12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BlacksmithCodeworks.OverthinkingTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EC78E9F92EA7F4BB0034AB12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BlacksmithCodeworks.OverthinkingTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OverthinkingTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OverthinkingTracker";
+			};
+			name = Debug;
+		};
+		EC78E9FA2EA7F4BB0034AB12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BlacksmithCodeworks.OverthinkingTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OverthinkingTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OverthinkingTracker";
+			};
+			name = Release;
+		};
+		EC78E9FC2EA7F4BB0034AB12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BlacksmithCodeworks.OverthinkingTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OverthinkingTracker;
+			};
+			name = Debug;
+		};
+		EC78E9FD2EA7F4BB0034AB12 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YPJZ6TC7HW;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BlacksmithCodeworks.OverthinkingTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OverthinkingTracker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EC78E9CF2EA7F4BA0034AB12 /* Build configuration list for PBXProject "OverthinkingTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC78E9F32EA7F4BB0034AB12 /* Debug */,
+				EC78E9F42EA7F4BB0034AB12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC78E9F52EA7F4BB0034AB12 /* Build configuration list for PBXNativeTarget "OverthinkingTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC78E9F62EA7F4BB0034AB12 /* Debug */,
+				EC78E9F72EA7F4BB0034AB12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC78E9F82EA7F4BB0034AB12 /* Build configuration list for PBXNativeTarget "OverthinkingTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC78E9F92EA7F4BB0034AB12 /* Debug */,
+				EC78E9FA2EA7F4BB0034AB12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EC78E9FB2EA7F4BB0034AB12 /* Build configuration list for PBXNativeTarget "OverthinkingTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC78E9FC2EA7F4BB0034AB12 /* Debug */,
+				EC78E9FD2EA7F4BB0034AB12 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EC78E9CC2EA7F4BA0034AB12 /* Project object */;
+}
